@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+</head>
+<body>
+
+<h2>Food Menu with Restaurants</h2>
+<a href="/cart/1">
+    <button>View Cart</button>
+</a>
+{% for food in foods %}
+
+    <div style="border:1px solid black; margin:10px; padding:10px;">
+        
+        <h3>{{ food[1] }}</h3>
+        <p>Price: ₹{{ food[2] }}</p>
+        <p>Category: {{ food[3] }}</p>
+        <p><b>Restaurant:</b> {{ food[4] }}</p>
+
+        <a href="/add_to_cart/{{ food[0] }}/1">
+    <button>Add to Cart</button>
+</a>
+
+
+    </div>
+
+{% endfor %}
+
+</body>
+</html>

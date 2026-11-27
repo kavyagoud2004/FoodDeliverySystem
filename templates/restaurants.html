@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurants</title>
+</head>
+<body>
+
+<h2>Restaurants List</h2>
+
+{% for restaurant in restaurants %}
+
+    <h3>{{ restaurant[1] }}</h3>
+    <p>{{ restaurant[2] }}</p>
+
+{% endfor %}
+
+</body>
+</html>

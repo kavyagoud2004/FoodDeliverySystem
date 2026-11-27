@@ -1,0 +1,11 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 50px;
+}
+
+a{
+    margin: 10px;
+    text-decoration: none;
+    font-size: 20px;
+}

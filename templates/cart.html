@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+</head>
+<body>
+
+<h2>Your Cart</h2>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Food Item</th>
+    <th>Price</th>
+    <th>Quantity</th>
+    <th>Total</th>
+    <th>Action</th>
+</tr>
+
+{% for item in cart_items %}
+
+<tr>
+    <td>{{ item.food_name }}</td>
+
+    <td>₹{{ item.price }}</td>
+
+    <td>{{ item.quantity }}</td>
+
+    <td>
+        ₹{{ item.price * item.quantity }}
+    </td>
+
+    <td>
+        <a href="/remove_from_cart/{{ item.cart_id }}">
+            <button>Delete</button>
+        </a>
+    </td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<h3>Total Price: ₹{{ total_price }}</h3>
+
+<form action="/place_order/{{ customer_id }}" method="post">
+    <button type="submit">Place Order</button>
+</form>
+
+</body>
+</html>
